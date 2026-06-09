@@ -1,0 +1,101 @@
+Priority,customerID,ChurnProbability,ActualChurn,Contract,tenure,MonthlyCharges,TotalCharges,InternetService,PaymentMethod
+1,0928-JMXNP,0.9744233750284748,0,Month-to-month,4,29.9,118.25,DSL,Electronic check
+2,7273-TEFQD,0.9614653563540065,1,Month-to-month,3,41.15,132.2,DSL,Electronic check
+3,3677-IYRBF,0.9446803877323757,1,Month-to-month,2,30.4,78.65,DSL,Electronic check
+4,5380-AFSSK,0.9424556783550494,1,Month-to-month,5,93.9,486.85,Fiber optic,Mailed check
+5,5419-CONWX,0.9395410364569711,1,Month-to-month,4,99.8,442.85,Fiber optic,Credit card (automatic)
+6,4587-VVTOX,0.9347863546758943,1,Month-to-month,6,105.3,545.2,Fiber optic,Electronic check
+7,4250-ZBWLV,0.9280647019532823,1,One year,68,108.45,7176.55,Fiber optic,Electronic check
+8,7571-YXDAD,0.9257988850537452,1,Month-to-month,2,74.9,147.15,Fiber optic,Credit card (automatic)
+9,2952-QAYZF,0.9238657357504152,1,Month-to-month,5,85.3,424.15,Fiber optic,Electronic check
+10,4633-MKHYU,0.9232710353881818,0,Month-to-month,9,88.4,788.6,Fiber optic,Mailed check
+11,9681-OXGVC,0.9208885298047432,1,Month-to-month,5,100.5,514.0,Fiber optic,Electronic check
+12,1731-TVIUK,0.9203269065192381,1,Month-to-month,4,93.5,362.2,Fiber optic,Electronic check
+13,0841-NULXI,0.9198694539500976,1,Month-to-month,1,35.55,35.55,DSL,Electronic check
+14,6333-YDVLT,0.915751956704375,0,One year,65,110.0,7138.65,Fiber optic,Credit card (automatic)
+15,8132-YPVBX,0.9141955629180121,0,Month-to-month,6,85.95,514.6,Fiber optic,Mailed check
+16,6857-VWJDT,0.9138961071821813,1,Month-to-month,1,95.65,95.65,Fiber optic,Mailed check
+17,8397-MVTAZ,0.9062772559808112,1,Month-to-month,34,100.05,3480.0,Fiber optic,Electronic check
+18,2985-FMWYF,0.9051902795741127,0,Month-to-month,23,93.5,2341.55,Fiber optic,Electronic check
+19,4088-YLDSU,0.9031290990631184,1,One year,55,104.15,5743.05,Fiber optic,Electronic check
+20,5052-PNLOS,0.9031219534610747,1,Month-to-month,3,105.35,323.25,Fiber optic,Bank transfer (automatic)
+21,6137-NICCO,0.9023275179625917,0,Month-to-month,6,94.05,518.75,Fiber optic,Mailed check
+22,8161-QYMTT,0.8999314116535474,0,Month-to-month,7,94.1,701.3,Fiber optic,Electronic check
+23,3707-GNWHM,0.8987004438888337,1,Month-to-month,1,74.25,74.25,Fiber optic,Mailed check
+24,6328-ZPBGN,0.8986114787771722,1,Month-to-month,11,95.15,997.65,Fiber optic,Bank transfer (automatic)
+25,3352-ALMCK,0.8962304493046387,0,Month-to-month,40,102.65,4108.15,Fiber optic,Mailed check
+26,7398-SKNQZ,0.8944143482635426,0,Month-to-month,3,94.9,273.2,Fiber optic,Electronic check
+27,2720-WGKHP,0.8929517900690475,1,Month-to-month,2,94.0,181.7,Fiber optic,Electronic check
+28,6212-ATMLK,0.8926094189785455,0,Month-to-month,50,95.7,4729.75,Fiber optic,Electronic check
+29,6521-YYTYI,0.8902526997623795,1,Month-to-month,1,93.3,93.3,Fiber optic,Electronic check
+30,4059-IIEBK,0.8899049182969658,0,Month-to-month,7,78.55,522.95,Fiber optic,Bank transfer (automatic)
+31,8080-DDEMJ,0.8890254236857135,1,Month-to-month,1,45.1,45.1,DSL,Electronic check
+32,4706-DGAHW,0.8887674048791941,0,Month-to-month,1,45.2,45.2,DSL,Electronic check
+33,2103-ZRXFN,0.8879848655616419,0,Month-to-month,1,50.75,50.75,DSL,Mailed check
+34,6680-WKXRZ,0.8879393919413895,1,Month-to-month,3,74.4,215.8,Fiber optic,Bank transfer (automatic)
+35,3295-YVUSR,0.8879138169299798,0,Month-to-month,2,72.6,154.3,Fiber optic,Mailed check
+36,9821-BESNZ,0.886111391104895,0,One year,66,104.25,6860.6,Fiber optic,Electronic check
+37,9667-TKTVZ,0.8853849774424626,0,Month-to-month,2,54.35,117.05,DSL,Mailed check
+38,4678-DVQEO,0.885280614298337,1,Month-to-month,1,52.2,52.2,DSL,Electronic check
+39,2674-MIAHT,0.8833540623847465,0,Month-to-month,4,80.3,324.2,Fiber optic,Mailed check
+40,4208-UFFGW,0.8828900167358689,1,Month-to-month,2,44.95,85.15,DSL,Mailed check
+41,9221-OTIVJ,0.8811953833661699,1,Month-to-month,14,104.85,1531.4,Fiber optic,Electronic check
+42,3966-HRMZA,0.8810850016493047,0,Month-to-month,3,75.05,202.9,Fiber optic,Mailed check
+43,1264-BYWMS,0.8803500520715931,1,Month-to-month,55,96.8,5283.95,Fiber optic,Electronic check
+44,7181-BQYBV,0.8801780286734544,1,Month-to-month,1,102.45,102.45,Fiber optic,Electronic check
+45,1069-XAIEM,0.8793380768873726,1,Month-to-month,1,85.05,85.05,Fiber optic,Electronic check
+46,4546-FOKWR,0.8792304033327035,0,Month-to-month,16,74.75,1129.35,Fiber optic,Credit card (automatic)
+47,8821-XNHVZ,0.8781658303545414,1,Month-to-month,1,80.05,80.05,Fiber optic,Mailed check
+48,4229-CZMLL,0.8769851631648383,1,Month-to-month,6,74.9,469.8,Fiber optic,Electronic check
+49,4686-UXDML,0.8755551742618831,0,Month-to-month,21,99.85,1992.55,Fiber optic,Credit card (automatic)
+50,7029-RPUAV,0.8755232739809549,1,Month-to-month,17,100.45,1622.45,Fiber optic,Credit card (automatic)
+51,6608-QQLVK,0.8752479384167788,1,Month-to-month,1,50.5,50.5,DSL,Electronic check
+52,7663-RGWBC,0.8752018661507442,1,Month-to-month,1,44.15,44.15,DSL,Mailed check
+53,3334-CTHOL,0.8746290987675266,1,Month-to-month,1,49.95,49.95,DSL,Bank transfer (automatic)
+54,6892-XPFPU,0.8741194736957398,1,Month-to-month,24,104.25,2433.9,Fiber optic,Electronic check
+55,1448-PWKYE,0.8729790846892355,1,Month-to-month,1,80.0,80.0,Fiber optic,Electronic check
+56,3750-CKVKH,0.872480035012846,1,Month-to-month,2,67.75,116.65,Fiber optic,Electronic check
+57,3030-YDNRM,0.871648114678923,0,Month-to-month,8,74.85,572.45,Fiber optic,Electronic check
+58,2860-RANUS,0.871621173277685,1,Month-to-month,20,85.8,1727.5,Fiber optic,Credit card (automatic)
+59,4237-RLAQD,0.8714095655688198,1,Month-to-month,1,45.85,45.85,DSL,Mailed check
+60,2135-RXIHG,0.8710613473063683,1,Month-to-month,1,45.65,45.65,DSL,Electronic check
+61,8443-ZRDBZ,0.8709429557100221,1,Month-to-month,4,76.05,318.9,Fiber optic,Electronic check
+62,1867-BDVFH,0.870687328791531,1,Month-to-month,11,74.35,834.2,Fiber optic,Electronic check
+63,4813-HQMGZ,0.8694684384980951,0,Month-to-month,8,90.25,743.75,Fiber optic,Electronic check
+64,2865-TCHJW,0.8691567768756834,1,Month-to-month,4,89.2,346.2,Fiber optic,Electronic check
+65,4115-NZRKS,0.8674502051899486,0,Month-to-month,7,89.15,574.35,Fiber optic,Electronic check
+66,4817-VYYWS,0.8673466838411519,1,Month-to-month,30,100.2,2983.8,Fiber optic,Electronic check
+67,8245-UMPYT,0.8659786952082951,1,Month-to-month,16,96.4,1581.2,Fiber optic,Electronic check
+68,4521-YEEHE,0.8650108969440216,0,Month-to-month,18,88.85,1594.75,Fiber optic,Electronic check
+69,4912-PIGUY,0.8649524321552,0,Month-to-month,1,84.6,84.6,Fiber optic,Electronic check
+70,7072-MBHEV,0.864473281479221,0,Month-to-month,11,78.1,864.85,Fiber optic,Credit card (automatic)
+71,5482-VXSXJ,0.8638811946204131,0,Month-to-month,22,93.2,2157.3,Fiber optic,Mailed check
+72,6198-RTPMF,0.8634148433390251,0,Month-to-month,17,92.6,1579.7,Fiber optic,Electronic check
+73,7044-YAACC,0.8629523312752772,0,Month-to-month,4,70.2,280.35,Fiber optic,Electronic check
+74,0970-ETWGE,0.8623145132121594,1,Month-to-month,1,89.55,89.55,Fiber optic,Electronic check
+75,8709-KRDVL,0.8615561919025393,0,Month-to-month,33,100.0,3320.6,Fiber optic,Electronic check
+76,8380-PEFPE,0.8610957182082808,1,Month-to-month,1,71.65,71.65,Fiber optic,Electronic check
+77,9507-EXLTT,0.8602553968167659,1,Month-to-month,1,79.35,79.35,Fiber optic,Bank transfer (automatic)
+78,7952-OBOYL,0.8599846566404266,0,Month-to-month,3,89.85,244.45,Fiber optic,Mailed check
+79,5542-TBBWB,0.8598183460001313,0,Month-to-month,1,69.9,69.9,Fiber optic,Electronic check
+80,9804-ICWBG,0.8598183460001313,1,Month-to-month,1,69.9,69.9,Fiber optic,Electronic check
+81,2514-GINMM,0.8593225594075785,1,Month-to-month,1,79.5,79.5,Fiber optic,Electronic check
+82,7354-OIJLX,0.858536036474105,0,Month-to-month,9,75.85,724.65,Fiber optic,Electronic check
+83,5380-WJKOV,0.8575471693490768,1,Month-to-month,34,106.35,3549.25,Fiber optic,Electronic check
+84,7587-RZNME,0.857193611246075,1,Month-to-month,3,43.3,123.65,DSL,Electronic check
+85,0322-CHQRU,0.8568215153777171,1,Month-to-month,2,45.35,89.5,DSL,Electronic check
+86,6899-PPEEA,0.8567102556398644,1,Month-to-month,37,96.55,3580.3,Fiber optic,Electronic check
+87,3932-IJWDZ,0.8563200517382258,0,Month-to-month,45,103.65,4747.85,Fiber optic,Bank transfer (automatic)
+88,7465-ZZRVX,0.8556088701080558,0,Month-to-month,1,70.35,70.35,Fiber optic,Electronic check
+89,8111-SLLHI,0.8553591275875468,1,Month-to-month,39,105.65,4284.8,Fiber optic,Electronic check
+90,2077-MPJQO,0.8551266949471942,0,Month-to-month,7,75.4,533.05,Fiber optic,Electronic check
+91,3191-CSNMG,0.8546890842913742,0,Month-to-month,3,80.7,239.45,Fiber optic,Electronic check
+92,2856-HYAPG,0.8546613522381348,1,Month-to-month,1,68.65,68.65,Fiber optic,Electronic check
+93,9747-DDZOS,0.8546117858097607,1,Month-to-month,1,73.5,73.5,Fiber optic,Bank transfer (automatic)
+94,6311-UEUME,0.8537421698556237,1,Month-to-month,29,78.9,2384.15,Fiber optic,Electronic check
+95,1200-TUZHR,0.8531570136772857,0,Month-to-month,8,85.2,695.75,Fiber optic,Electronic check
+96,2897-DOVND,0.8518234871525739,0,Month-to-month,2,69.8,146.65,Fiber optic,Electronic check
+97,4090-KPJIP,0.8506983762988619,0,Month-to-month,3,74.95,212.4,Fiber optic,Electronic check
+98,8183-ONMXC,0.8505099076954514,1,Month-to-month,2,80.75,159.45,Fiber optic,Electronic check
+99,6047-YHPVI,0.8504758917960288,1,Month-to-month,5,69.7,316.9,Fiber optic,Electronic check
+100,5331-RGMTT,0.8501070975715262,0,Month-to-month,54,99.05,5295.7,Fiber optic,Credit card (automatic)
